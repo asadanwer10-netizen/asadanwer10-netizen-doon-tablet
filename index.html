@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doon Tablet (Doon-E &amp; Doon-E Conti) | ABC Pharmaceuticals — Medical Affairs</title>
+  <meta name="description" content="Comprehensive Clinical Reference on Menopause Hormone Therapy (MHT) for Doon Tablet (17β-Estradiol Hemihydrate + Dydrogesterone) by ABC Pharmaceuticals." />
+  <style>
+    /* Doon Tablet — ABC Pharmaceuticals Medical Affairs Single-Page App */
+    :root {
+      --bg-primary: #FFFFFF;
+      --bg-subtle: #FDF9FA;
+      --bg-card: #FFFFFF;
+      --crimson-900: #6E1121;
+      --crimson-700: #9B1B30;
+      --crimson-600: #B8293D;
+      --crimson-100: #FBECEF;
+      --crimson-50: #FDF5F7;
+      --text-main: #1C232B;
+      --text-muted: #52606D;
+      --border-light: #E8DCE0;
+      --shadow-sm: 0 2px 8px rgba(155, 27, 48, 0.06);
+      --shadow-md: 0 8px 24px rgba(155, 27, 48, 0.09);
+      --radius: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top HCP Disclaimer Banner */
+    .hcp-banner {
+      background-color: var(--crimson-900);
+      color: #FFFFFF;
+      text-align: center;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      padding: 7px 16px;
+      font-weight: 500;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: #FFFFFF;
+      border-bottom: 1px solid var(--border-light);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 1px 6px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-container {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .brand-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--crimson-700);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    nav button.nav-btn {
+      background: none;
+      border: none;
+      font-family: inherit;
+      cursor: pointer;
+      color: var(--text-main);
+      font-size: 0.83rem;
+      font-weight: 500;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: all 0.2s ease;
+    }
+
+    nav button.nav-btn:hover,
+    nav button.nav-btn.active {
+      background-color: var(--crimson-100);
+      color: var(--crimson-700);
+      font-weight: 700;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-light);
+      color: var(--crimson-700);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+
+    /* Page View Switching */
+    .page-section {
+      display: none;
+      animation: fadeIn 0.22s ease-in-out;
+    }
+
+    .page-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #FFFFFF 0%, var(--crimson-50) 100%);
+      border: 1px solid var(--border-light);
+      border-left: 5px solid var(--crimson-700);
+      border-radius: var(--radius);
+      padding: 38px 34px;
+      margin-bottom: 34px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: var(--crimson-100);
+      color: var(--crimson-700);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: 2.15rem;
+      color: var(--crimson-900);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .hero p.subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 800px;
+      margin-bottom: 22px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--crimson-700);
+      color: #FFFFFF;
+      border: 1.5px solid var(--crimson-700);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--crimson-900);
+      border-color: var(--crimson-900);
+    }
+
+    .btn-outline {
+      border: 1.5px solid var(--crimson-700);
+      color: var(--crimson-700);
+      background-color: #FFFFFF;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--crimson-50);
+    }
+
+    /* Section Headers */
+    .page-header {
+      border-bottom: 2px solid var(--crimson-100);
+      padding-bottom: 14px;
+      margin-bottom: 26px;
+    }
+
+    .page-header .section-num {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--crimson-700);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .page-header h1 {
+      font-size: 1.85rem;
+      color: var(--crimson-900);
+      margin-top: 4px;
+    }
+
+    h2 {
+      font-size: 1.32rem;
+      color: var(--crimson-700);
+      margin: 26px 0 12px;
+    }
+
+    h3 {
+      font-size: 1.08rem;
+      color: var(--text-main);
+      margin: 14px 0 8px;
+    }
+
+    p {
+      margin-bottom: 14px;
+    }
+
+    /* Grids & Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 22px;
+      margin: 18px 0;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin: 18px 0;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-accent {
+      border-top: 4px solid var(--crimson-700);
+    }
+
+    .stat-highlight {
+      font-size: 1.95rem;
+      font-weight: 800;
+      color: var(--crimson-700);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    /* Lists */
+    ul.styled-list {
+      margin: 10px 0 16px 20px;
+    }
+
+    ul.styled-list li {
+      margin-bottom: 8px;
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 18px 0;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #FFFFFF;
+      font-size: 0.91rem;
+    }
+
+    th {
+      background-color: var(--crimson-700);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 12px 15px;
+      font-weight: 600;
+    }
+
+    td {
+      padding: 11px 15px;
+      border-bottom: 1px solid var(--border-light);
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td {
+      background-color: var(--bg-subtle);
+    }
+
+    /* Callout Boxes */
+    .callout {
+      background-color: var(--crimson-50);
+      border-left: 4px solid var(--crimson-700);
+      padding: 15px 18px;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      margin: 18px 0;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      color: var(--crimson-900);
+      margin-bottom: 4px;
+    }
+
+    /* Pill / Cycle Visualizer */
+    .cycle-grid {
+      display: grid;
+      grid-template-columns: repeat(14, 1fr);
+      gap: 5px;
+      margin: 12px 0;
+    }
+
+    .pill-day {
+      text-align: center;
+      padding: 7px 3px;
+      border-radius: 6px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .pill-peach {
+      background-color: #FADBD8;
+      color: #78281F;
+      border: 1px solid #E6B0AA;
+    }
+
+    .pill-grey {
+      background-color: #E5E7E9;
+      color: #2C3E50;
+      border: 1px solid #BDC3C7;
+    }
+
+    .pill-conti {
+      background-color: var(--crimson-100);
+      color: var(--crimson-900);
+      border: 1px solid #E6B0AA;
+    }
+
+    /* Chart Bars */
+    .bar-row {
+      margin-bottom: 13px;
+    }
+
+    .bar-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.87rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .bar-track {
+      background-color: #F2EAEB;
+      height: 13px;
+      border-radius: 7px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      background-color: var(--crimson-700);
+      height: 100%;
+      border-radius: 7px;
+    }
+
+    .bar-fill-muted {
+      background-color: #8D99AE;
+      height: 100%;
+      border-radius: 7px;
+    }
+
+    /* Pagination */
+    .page-nav {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--bg-subtle);
+      border-top: 1px solid var(--border-light);
+      padding: 30px 24px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-brand {
+      font-weight: 700;
+      color: var(--crimson-700);
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    @media (max-width: 960px) {
+      .menu-toggle {
+        display: block;
+      }
+      nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 10px;
+      }
+      nav ul.open {
+        display: flex;
+      }
+      nav button.nav-btn {
+        width: 100%;
+        text-align: left;
+      }
+      .cycle-grid {
+        grid-template-columns: repeat(7, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="hcp-banner">
+    FOR THE USE OF A REGISTERED MEDICAL PRACTITIONER, HOSPITAL OR LABORATORY ONLY | ABC PHARMACEUTICALS — MEDICAL AFFAIRS
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <div class="brand" onclick="showPage('overview')">
+        <span class="brand-title">Doon Tablet</span>
+        <span class="brand-sub">ABC Pharmaceuticals &bull; Medical Affairs</span>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle Menu" onclick="toggleMobileMenu()">Sections &#9776;</button>
+      <nav>
+        <ul id="main-nav">
+          <li><button class="nav-btn active" data-target="overview" onclick="showPage('overview')">Overview</button></li>
+          <li><button class="nav-btn" data-target="sec1" onclick="showPage('sec1')">1. Preface</button></li>
+          <li><button class="nav-btn" data-target="sec2" onclick="showPage('sec2')">2. Doon Tablet</button></li>
+          <li><button class="nav-btn" data-target="sec3" onclick="showPage('sec3')">3. Superiority</button></li>
+          <li><button class="nav-btn" data-target="sec4" onclick="showPage('sec4')">4. 17β-Estradiol</button></li>
+          <li><button class="nav-btn" data-target="sec5" onclick="showPage('sec5')">5. Dydrogesterone</button></li>
+          <li><button class="nav-btn" data-target="sec6" onclick="showPage('sec6')">6. MHT Guidance</button></li>
+          <li><button class="nav-btn" data-target="sec7" onclick="showPage('sec7')">7. Clinical Data</button></li>
+          <li><button class="nav-btn" data-target="sec8" onclick="showPage('sec8')">8. Safety Data</button></li>
+          <li><button class="nav-btn" data-target="sec9" onclick="showPage('sec9')">9. Guidelines</button></li>
+          <li><button class="nav-btn" data-target="sec10" onclick="showPage('sec10')">10. References</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- OVERVIEW PAGE -->
+    <section id="overview" class="page-section active">
+      <div class="hero">
+        <span class="hero-badge">Product Monograph &bull; Menopause Hormone Therapy (MHT)</span>
+        <h1>Doon Tablet (Doon-E &amp; Doon-E Conti)</h1>
+        <p class="subtitle">
+          17β-Estradiol Hemihydrate + Dydrogesterone Tablets — A Comprehensive Clinical Reference by <strong>ABC Pharmaceuticals Medical Affairs</strong> for the management of estrogen deficiency symptoms and prevention of postmenopausal osteoporosis in women with an intact uterus.
+        </p>
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="showPage('sec2')">Explore Formulations &amp; Dosing</button>
+          <button class="btn btn-outline" onclick="showPage('sec7')">Review Clinical Evidence</button>
+        </div>
+      </div>
+
+      <h2>Monograph Directory (Section-by-Section)</h2>
+      <p>Select any section below to view the detailed clinical monograph:</p>
+
+      <div class="grid-3">
+        <div class="card card-accent">
+          <h3>1. Preface</h3>
+          <p>WHO definition of menopause, epidemiological burden in India (&gt;130 million postmenopausal women), and core symptom clusters.</p>
+          <button class="btn btn-outline" onclick="showPage('sec1')">Open Section 1</button>
+        </div>
+        <div class="card card-accent">
+          <h3>2. Doon-E &amp; Doon-E Conti</h3>
+          <p>Composition, strengths (2/10 mg sequential combipack vs. 1/5 mg continuous daily), indications, and 28-day administration schedules.</p>
+          <button class="btn btn-outline" onclick="showPage('sec2')">Open Section 2</button>
+        </div>
+        <div class="card card-accent">
+          <h3>3. Superiority of 17β-Estradiol</h3>
+          <p>Pharmacokinetic comparison of 17β-estradiol hemihydrate (T½ 35h) against estradiol valerate and conjugated equine estrogens (CEE).</p>
+          <button class="btn btn-outline" onclick="showPage('sec3')">Open Section 3</button>
+        </div>
+        <div class="card card-accent">
+          <h3>4. 17β-Estradiol</h3>
+          <p>Endogenous bio-identity, estrogen receptor affinity, structural comparisons, and vascular/metabolic advantages over synthetic estrogens.</p>
+          <button class="btn btn-outline" onclick="showPage('sec4')">Open Section 4</button>
+        </div>
+        <div class="card card-accent">
+          <h3>5. Dydrogesterone</h3>
+          <p>Retroprogesterone stereochemistry, selective endometrial protection, uterine-status regimen algorithm, and receptor selectivity profile.</p>
+          <button class="btn btn-outline" onclick="showPage('sec5')">Open Section 5</button>
+        </div>
+        <div class="card card-accent">
+          <h3>6. MHT Clinical Guidance</h3>
+          <p>Window of opportunity (&lt;60 yrs or &lt;10 yrs postmenopause), IMS 2026 Six Right Principles, contraindications, and monitoring protocols.</p>
+          <button class="btn btn-outline" onclick="showPage('sec6')">Open Section 6</button>
+        </div>
+        <div class="card card-accent">
+          <h3>7. Clinical Data</h3>
+          <p>Randomized trials &amp; real-world cohorts evaluating vasomotor relief, KMI reduction, bleeding profiles, BMD gains, and endothelial/lipid outcomes.</p>
+          <button class="btn btn-outline" onclick="showPage('sec7')">Open Section 7</button>
+        </div>
+        <div class="card card-accent">
+          <h3>8. Clinical Safety</h3>
+          <p>Breast cancer incidence (Finnish &amp; E3N cohorts), VTE &amp; cardiovascular safety (GPRD, ESTHER, QResearch/CPRD), and long-term lipid effects.</p>
+          <button class="btn btn-outline" onclick="showPage('sec8')">Open Section 8</button>
+        </div>
+        <div class="card card-accent">
+          <h3>9. Guideline Comparison</h3>
+          <p>Side-by-side matrix comparing NAMS, EMAS, BMS, International Menopause Society (2025), and Indian Menopause Society (2026).</p>
+          <button class="btn btn-outline" onclick="showPage('sec9')">Open Section 9</button>
+        </div>
+        <div class="card card-accent">
+          <h3>10. References</h3>
+          <p>Complete peer-reviewed clinical studies, regulatory SmPCs, and international menopause society citations.</p>
+          <button class="btn btn-outline" onclick="showPage('sec10')">Open Section 10</button>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <span></span>
+        <button class="btn btn-primary" onclick="showPage('sec1')">1. Preface &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 1: PREFACE -->
+    <section id="sec1" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 01</span>
+        <h1>Preface: Menopause &amp; Clinical Burden</h1>
+      </div>
+
+      <div class="grid-3">
+        <div class="card card-accent">
+          <div class="stat-highlight">&gt;130 Million</div>
+          <p>Women in India are currently living beyond menopause, representing a major midlife healthcare priority.</p>
+        </div>
+        <div class="card card-accent">
+          <div class="stat-highlight">46.2 Years</div>
+          <p>Average age of natural menopause in India, nearly 5 years earlier than in Western populations (51 years).</p>
+        </div>
+        <div class="card card-accent">
+          <div class="stat-highlight">12 Months</div>
+          <p>Consecutive months of amenorrhea required to confirm natural menopause per WHO criteria.</p>
+        </div>
+      </div>
+
+      <h2>Historical Context &amp; WHO Definition</h2>
+      <p>
+        The phenomenon of menopause has been documented since antiquity; Aristotle (384–322 BC) noted the cessation of menstruation around age 40. Clinically, menopause is a physiological milestone occurring in all women reaching midlife, driven by estrogen deficiency that triggers hot flushes, night sweats, insomnia, and vaginal dryness.
+      </p>
+      <div class="callout">
+        <div class="callout-title">World Health Organization (WHO) Definition</div>
+        Natural menopause is defined as the permanent cessation of menstruation resulting from the loss of ovarian follicular activity without an obvious intervening cause, confirmed only after <strong>12 consecutive months of amenorrhea</strong>.
+      </div>
+
+      <h2>Bothersome Symptoms of Menopause</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Vasomotor &amp; Sleep Disturbances</h3>
+          <ul class="styled-list">
+            <li><strong>Vasomotor Symptoms (VMS):</strong> Recurrent hot flushes and nocturnal sweating episodes.</li>
+            <li><strong>Sleep Disruption:</strong> Difficulty initiating or maintaining sleep and chronic insomnia.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Urogenital, Mood &amp; Somatic Symptoms</h3>
+          <ul class="styled-list">
+            <li><strong>Genitourinary Syndrome:</strong> Vaginal dryness, dyspareunia, and sexual dysfunction.</li>
+            <li><strong>Neuro-Musculoskeletal:</strong> Adverse mood changes, depressive symptoms, and joint/muscle discomfort.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('overview')">&larr; Overview</button>
+        <button class="btn btn-primary" onclick="showPage('sec2')">2. Doon Tablet Formulations &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PRODUCT PROFILE -->
+    <section id="sec2" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 02</span>
+        <h1>Doon-E &amp; Doon-E Conti Formulations</h1>
+      </div>
+
+      <p>
+        <strong>Doon Tablet</strong> combines bio-identical 17β-estradiol hemihydrate with the selective retroprogesterone dydrogesterone in two tailored oral strengths for sequential or continuous combined Menopause Hormone Therapy (MHT).
+      </p>
+
+      <div class="callout">
+        <div class="callout-title">Therapeutic Indications</div>
+        Indicated for the treatment of women with an <strong>intact uterus</strong> for symptoms of estrogen deficiency resulting from natural menopause or oophorectomy, and for the <strong>prevention of postmenopausal osteoporosis</strong>.
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-accent">
+          <h2>Doon-E 2/10 Tablets (Sequential Combipack)</h2>
+          <p><strong>Pack Presentation:</strong> Combipack of 28 film-coated tablets</p>
+          <ul class="styled-list">
+            <li><strong>Days 1–14 (14 Peach Tablets):</strong> Each film-coated tablet contains Estradiol Hemihydrate I.P. equivalent to <strong>Estradiol 2 mg</strong>.</li>
+            <li><strong>Days 15–28 (14 Grey Tablets):</strong> Each film-coated tablet contains Estradiol Hemihydrate I.P. equivalent to <strong>Estradiol 2 mg</strong> + <strong>Dydrogesterone I.P. 10 mg</strong>.</li>
+          </ul>
+          <h3>28-Day Sequential Cycle Schedule</h3>
+          <div class="cycle-grid">
+            <div class="pill-day pill-peach">D1<br>E2</div>
+            <div class="pill-day pill-peach">D2<br>E2</div>
+            <div class="pill-day pill-peach">D3<br>E2</div>
+            <div class="pill-day pill-peach">D4<br>E2</div>
+            <div class="pill-day pill-peach">D5<br>E2</div>
+            <div class="pill-day pill-peach">D6<br>E2</div>
+            <div class="pill-day pill-peach">D7<br>E2</div>
+            <div class="pill-day pill-peach">D8<br>E2</div>
+            <div class="pill-day pill-peach">D9<br>E2</div>
+            <div class="pill-day pill-peach">D10<br>E2</div>
+            <div class="pill-day pill-peach">D11<br>E2</div>
+            <div class="pill-day pill-peach">D12<br>E2</div>
+            <div class="pill-day pill-peach">D13<br>E2</div>
+            <div class="pill-day pill-peach">D14<br>E2</div>
+            <div class="pill-day pill-grey">D15<br>E2+D</div>
+            <div class="pill-day pill-grey">D16<br>E2+D</div>
+            <div class="pill-day pill-grey">D17<br>E2+D</div>
+            <div class="pill-day pill-grey">D18<br>E2+D</div>
+            <div class="pill-day pill-grey">D19<br>E2+D</div>
+            <div class="pill-day pill-grey">D20<br>E2+D</div>
+            <div class="pill-day pill-grey">D21<br>E2+D</div>
+            <div class="pill-day pill-grey">D22<br>E2+D</div>
+            <div class="pill-day pill-grey">D23<br>E2+D</div>
+            <div class="pill-day pill-grey">D24<br>E2+D</div>
+            <div class="pill-day pill-grey">D25<br>E2+D</div>
+            <div class="pill-day pill-grey">D26<br>E2+D</div>
+            <div class="pill-day pill-grey">D27<br>E2+D</div>
+            <div class="pill-day pill-grey">D28<br>E2+D</div>
+          </div>
+        </div>
+
+        <div class="card card-accent">
+          <h2>Doon-E Conti Tablets (Continuous Combined)</h2>
+          <p><strong>Pack Presentation:</strong> Strip of 28 film-coated tablets</p>
+          <ul class="styled-list">
+            <li><strong>Days 1–28 (All 28 Tablets):</strong> Each film-coated tablet contains Estradiol Hemihydrate I.P. equivalent to <strong>Estradiol 1 mg</strong> + <strong>Dydrogesterone I.P. 5 mg</strong>.</li>
+            <li><strong>Regimen Profile:</strong> Uninterrupted daily hormone delivery designed to induce endometrial atrophy and avoid cyclic withdrawal bleeding.</li>
+          </ul>
+          <h3>28-Day Continuous Cycle Schedule</h3>
+          <div class="cycle-grid">
+            <div class="pill-day pill-conti">D1<br>1/5</div>
+            <div class="pill-day pill-conti">D2<br>1/5</div>
+            <div class="pill-day pill-conti">D3<br>1/5</div>
+            <div class="pill-day pill-conti">D4<br>1/5</div>
+            <div class="pill-day pill-conti">D5<br>1/5</div>
+            <div class="pill-day pill-conti">D6<br>1/5</div>
+            <div class="pill-day pill-conti">D7<br>1/5</div>
+            <div class="pill-day pill-conti">D8<br>1/5</div>
+            <div class="pill-day pill-conti">D9<br>1/5</div>
+            <div class="pill-day pill-conti">D10<br>1/5</div>
+            <div class="pill-day pill-conti">D11<br>1/5</div>
+            <div class="pill-day pill-conti">D12<br>1/5</div>
+            <div class="pill-day pill-conti">D13<br>1/5</div>
+            <div class="pill-day pill-conti">D14<br>1/5</div>
+            <div class="pill-day pill-conti">D15<br>1/5</div>
+            <div class="pill-day pill-conti">D16<br>1/5</div>
+            <div class="pill-day pill-conti">D17<br>1/5</div>
+            <div class="pill-day pill-conti">D18<br>1/5</div>
+            <div class="pill-day pill-conti">D19<br>1/5</div>
+            <div class="pill-day pill-conti">D20<br>1/5</div>
+            <div class="pill-day pill-conti">D21<br>1/5</div>
+            <div class="pill-day pill-conti">D22<br>1/5</div>
+            <div class="pill-day pill-conti">D23<br>1/5</div>
+            <div class="pill-day pill-conti">D24<br>1/5</div>
+            <div class="pill-day pill-conti">D25<br>1/5</div>
+            <div class="pill-day pill-conti">D26<br>1/5</div>
+            <div class="pill-day pill-conti">D27<br>1/5</div>
+            <div class="pill-day pill-conti">D28<br>1/5</div>
+          </div>
+        </div>
+      </div>
+
+      <h2>Dosage &amp; Administration Rules</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Continuous Cycles</h3>
+          <p>Take 1 tablet daily for 28 days. Immediately start a new 28-day pack on the next day <strong>without any tablet-free break</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Missed Dose Protocol</h3>
+          <p>If forgotten, take as soon as remembered. If <strong>more than 12 hours</strong> have elapsed, skip the missed tablet and take the next scheduled dose as usual.</p>
+        </div>
+        <div class="card">
+          <h3>Food Interaction</h3>
+          <p>Both <strong>Doon-E 2/10</strong> and <strong>Doon-E Conti</strong> may be taken with or without food at a consistent time each day.</p>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('sec1')">&larr; 1. Preface</button>
+        <button class="btn btn-primary" onclick="showPage('sec3')">3. Superiority of 17β-Estradiol &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SUPERIORITY -->
+    <section id="sec3" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 03</span>
+        <h1>Superiority of 17β-Estradiol Hemihydrate Over Other Estrogens</h1>
+      </div>
+
+      <p>
+        Not all oral estrogens exhibit identical pharmacokinetics or hepatic metabolic impact. <strong>17β-Estradiol Hemihydrate</strong> delivers unconjugated, bio-identical hormone with prolonged plasma half-life and minimal hepatic overload.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Pharmacological Parameter</th>
+              <th>17β-Estradiol Hemihydrate (Doon Tablet)</th>
+              <th>Estradiol Valerate</th>
+              <th>Conjugated Equine Estrogens (CEE)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Chemical Structure</strong></td>
+              <td>Chemically and biologically identical to endogenous human ovarian estradiol.</td>
+              <td>Esterified prodrug; split in liver into 17β-estradiol and valeric acid.</td>
+              <td>Complex mixture of ~200 compounds (estrone &amp; equilin sulfates).</td>
+            </tr>
+            <tr>
+              <td><strong>Conjugation &amp; Activity</strong></td>
+              <td>Unconjugated; circulates directly in plasma as active "free" estradiol.</td>
+              <td>Requires enzymatic cleavage prior to systemic receptor activation.</td>
+              <td>Inactive until cleaved into free steroids.</td>
+            </tr>
+            <tr>
+              <td><strong>Absorption &amp; First-Pass Effect</strong></td>
+              <td>Large microcrystal surface area enables rapid absorption, escaping excessive gut metabolism.</td>
+              <td>Subject to extensive hepatic first-pass metabolism; valerate slows intestinal breakdown.</td>
+              <td>Relatively slow absorption; imposes <strong>2–3&times; extra metabolic load on the liver</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Elimination Half-Life (T½)</strong></td>
+              <td><strong>35 hours</strong> (sustained plasma coverage)</td>
+              <td>Rapidly converted; shorter terminal bio-window</td>
+              <td><strong>12–16 hours</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('sec2')">&larr; 2. Doon Tablet</button>
+        <button class="btn btn-primary" onclick="showPage('sec4')">4. 17β-Estradiol &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 17B-ESTRADIOL -->
+    <section id="sec4" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 04</span>
+        <h1>17β-Estradiol: Receptor Pharmacology &amp; Metabolic Profile</h1>
+      </div>
+
+      <p>
+        More than <strong>50% of postmenopausal women</strong> develop clinical symptoms secondary to estrogen deficiency. Timely, individualized estrogen replacement serves as cornerstone preventive medicine when paired with an optimal benefit-risk formulation.
+      </p>
+
+      <div class="grid-2">
+        <div class="card card-accent">
+          <h2>Receptor Affinity &amp; Bio-Identity</h2>
+          <p>
+            Natural and synthetic estrogens—including 17β-estradiol, estradiol valerate, estrone, estriol, equilin, dihydroequilin, equilenin, and dihydroequilenin—differ substantially in biological potency. Strong estrogenic efficacy requires high-affinity binding to human estrogen receptors.
+          </p>
+          <p>
+            <strong>17β-estradiol</strong> is structurally identical to endogenous human ovarian estradiol, distinguishing it from equine-derived and synthetic analogues.
+          </p>
+        </div>
+
+        <div class="card card-accent">
+          <h2>Cardiometabolic &amp; Hepatic Advantage</h2>
+          <p>
+            While both CEE and 17β-estradiol alleviate vasomotor symptoms, <strong>17β-estradiol is preferred</strong> in women with cardiovascular or metabolic risk factors.
+          </p>
+          <ul class="styled-list">
+            <li>CEE's pronounced hepatic first-pass stimulation elevates triglycerides, C-reactive protein (CRP), and pro-coagulant clotting factors significantly more than 17β-estradiol.</li>
+            <li>In genitourinary syndrome of menopause (GSM), 17β-estradiol demonstrates superior patient-reported symptom relief compared with other estrogen formulations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('sec3')">&larr; 3. Superiority</button>
+        <button class="btn btn-primary" onclick="showPage('sec5')">5. Dydrogesterone &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 5: DYDROGESTERONE -->
+    <section id="sec5" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 05</span>
+        <h1>Dydrogesterone: Retroprogesterone Pharmacology</h1>
+      </div>
+
+      <p>
+        In women with an intact uterus, adding a progestogen is mandatory to counter estrogen-driven endometrial proliferation and prevent endometrial hyperplasia or carcinoma.
+      </p>
+
+      <h2>Uterine Status Decides the MHT Regimen</h2>
+      <div class="grid-3">
+        <div class="card card-accent">
+          <h3>Intact Uterus</h3>
+          <p><strong>Progestogen Required:</strong> Women with an intact uterus require estrogen plus progestogen (such as Doon-E or Doon-E Conti) to protect the endometrium.</p>
+        </div>
+        <div class="card">
+          <h3>Total Hysterectomy</h3>
+          <p><strong>Estrogen Alone:</strong> Women without a uterus generally receive unopposed estrogen, except in histories of endometriosis, supracervical hysterectomy (cervical stump), or stage I endometrial carcinoma.</p>
+        </div>
+        <div class="card card-accent">
+          <h3>Endometrial Ablation</h3>
+          <p><strong>Progestogen Required:</strong> Women with an ablated lining (uterus in situ) still require progestogen protection because residual endometrial tissue may persist.</p>
+        </div>
+      </div>
+
+      <h2>Retroprogesterone Stereochemistry</h2>
+      <p>
+        Natural progesterone suffers from poor oral bioavailability. Dydrogesterone is a stereoisomer (<strong>"retro" progesterone</strong>) in which the hydrogen atom at carbon-9 is in the β-position and the methyl group at carbon-10 is in the α-position (reversed relative to natural progesterone), alongside an additional double bond between carbons 6 and 7. This bent molecular geometry confers high oral bioavailability, metabolic stability, and pure progesterone-receptor selectivity.
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Endometrial &amp; Anti-Estrogenic Mechanisms</h3>
+          <ul class="styled-list">
+            <li><strong>Selective PR Agonism:</strong> Promotes secretory endometrial transformation and antagonizes estrogen-induced proliferation.</li>
+            <li><strong>Local Enzyme Modulation:</strong> Inhibits estradiol-activating enzymes (<strong>HSD17β1</strong> and <strong>AKR1C3</strong>) while upregulating estradiol-inactivating <strong>HSD17β2</strong>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Absence of Off-Target Hormonal Effects</h3>
+          <ul class="styled-list">
+            <li><strong>No Androgenic Activity:</strong> Does not adversely impact blood lipids or cause androgenic side effects (unlike norethisterone acetate or MPA).</li>
+            <li><strong>Neutral Metabolic Profile:</strong> Lacks estrogenic, glucocorticoid, or mineralocorticoid activity.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Receptor Selectivity Comparison Across Progestogens</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Progestogen</th>
+              <th>Progestogenic</th>
+              <th>Estrogenic</th>
+              <th>Androgenic</th>
+              <th>Anti-Androgenic</th>
+              <th>Glucocorticoid</th>
+              <th>Anti-Mineralocorticoid</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Dydrogesterone</strong></td>
+              <td><strong>+</strong></td>
+              <td>&minus;</td>
+              <td>&minus;</td>
+              <td>&minus; (Neutral)</td>
+              <td>&minus;</td>
+              <td>&minus;</td>
+            </tr>
+            <tr>
+              <td><strong>Progesterone</strong></td>
+              <td>+</td>
+              <td>&minus;</td>
+              <td>&minus;</td>
+              <td>+</td>
+              <td>+</td>
+              <td>+</td>
+            </tr>
+            <tr>
+              <td><strong>Drospirenone</strong></td>
+              <td>+</td>
+              <td>&minus;</td>
+              <td>&minus;</td>
+              <td>+</td>
+              <td>&minus;</td>
+              <td>+</td>
+            </tr>
+            <tr>
+              <td><strong>Medroxyprogesterone Acetate (MPA)</strong></td>
+              <td>+</td>
+              <td>&minus;</td>
+              <td>+ (Weak)</td>
+              <td>&minus;</td>
+              <td>+</td>
+              <td>&minus;</td>
+            </tr>
+            <tr>
+              <td><strong>Norethisterone Acetate (NETA)</strong></td>
+              <td>+</td>
+              <td>+ (Weak)</td>
+              <td>+</td>
+              <td>&minus;</td>
+              <td>&minus;</td>
+              <td>&minus;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('sec4')">&larr; 4. 17β-Estradiol</button>
+        <button class="btn btn-primary" onclick="showPage('sec6')">6. MHT Clinical Guidance &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 6: MHT CLINICAL GUIDANCE -->
+    <section id="sec6" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 06</span>
+        <h1>Menopause Hormone Therapy (MHT): Clinical Guidance Overview</h1>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title">IMS 2026 "Six Right Principles" for Systemic MHT</div>
+        Right Woman &bull; Right Age &bull; Right Hormone &bull; Right Regimen &bull; Right Route &bull; Right Dose
+      </div>
+
+      <h2>Core Indications &amp; Window of Opportunity</h2>
+      <div class="grid-2">
+        <div class="card card-accent">
+          <h3>Accepted Clinical Indications</h3>
+          <ul class="styled-list">
+            <li>Moderate-to-severe vasomotor symptoms (hot flushes, night sweats).</li>
+            <li>Genitourinary syndrome of menopause (GSM).</li>
+            <li>Prevention of postmenopausal bone loss and osteoporotic fractures.</li>
+            <li>Premature ovarian insufficiency (POI) and early menopause (generally continued until the average age of natural menopause).</li>
+          </ul>
+        </div>
+        <div class="card card-accent">
+          <h3>The "Window of Opportunity" (Timing Hypothesis)</h3>
+          <ul class="styled-list">
+            <li><strong>Optimal Window (&lt;60 years or &lt;10 years since menopause):</strong> Associated with reduced all-cause mortality and fewer cardiovascular events (supported by ELITE, KEEPS, and Brinton's "Healthy Cell Bias" hypothesis).</li>
+            <li><strong>Late Initiation (&gt;10 years postmenopause or &ge;60 years):</strong> Less favorable benefit-risk profile due to higher baseline CHD, stroke, VTE, and dementia risks. De novo initiation &gt;20 years postmenopause (&ge;70 years) is not recommended.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Sequential vs. Continuous Combined Regimen Selection</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Sequential Combined MHT (Doon-E 2/10)</th>
+              <th>Continuous Combined MHT (Doon-E Conti 1/5)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Target Patient Stage</strong></td>
+              <td>Perimenopause / late menopause transition or within 1–2 years of final menstrual period (FMP).</td>
+              <td>Postmenopausal women (&gt;1–2 years past FMP) seeking bleed-free therapy.</td>
+            </tr>
+            <tr>
+              <td><strong>Progestogen Schedule</strong></td>
+              <td>Estrogen daily for 28 days + dydrogesterone 10 mg for the last 14 days (Days 15–28).</td>
+              <td>Daily uninterrupted estradiol 1 mg + dydrogesterone 5 mg for all 28 days.</td>
+            </tr>
+            <tr>
+              <td><strong>Bleeding Expectation</strong></td>
+              <td>Predictable scheduled withdrawal bleed at the end of the progestogen phase.</td>
+              <td>Aims to induce endometrial atrophy and amenorrhea (mild spotting possible in first 3–6 months).</td>
+            </tr>
+            <tr>
+              <td><strong>Transition Rule</strong></td>
+              <td colspan="2">Women &gt;45 years on sequential MHT should be offered a switch to continuous combined MHT after <strong>5 years of sequential use or by age 54</strong>, whichever comes first.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Contraindications, Follow-Up &amp; Stop Criteria</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Absolute Contraindications</h3>
+          <ul class="styled-list">
+            <li>Undiagnosed abnormal vaginal bleeding.</li>
+            <li>Known, current, suspected, or past breast cancer or estrogen-dependent malignancy.</li>
+            <li>Active or recent VTE; history of stroke or myocardial infarction.</li>
+            <li>Severe active liver disease or porphyria cutanea tarda.</li>
+            <li>Known or suspected pregnancy.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Monitoring &amp; Immediate Discontinuation</h3>
+          <ul class="styled-list">
+            <li><strong>Review Schedule:</strong> 1–2 months post-initiation (tolerance/compliance), 3 months (bleeding pattern), and annually thereafter.</li>
+            <li><strong>Immediate Stop Signals:</strong> New/worsening migraine with aura, visual disturbance, jaundice, significant BP elevation, new breast lumps, or unscheduled bleeding pending workup (TVUS / endometrial biopsy).</li>
+            <li><strong>Elective Surgery:</strong> Discontinue 4–6 weeks before major surgery involving prolonged immobilization.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('sec5')">&larr; 5. Dydrogesterone</button>
+        <button class="btn btn-primary" onclick="showPage('sec7')">7. Clinical Data &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CLINICAL DATA -->
+    <section id="sec7" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 07</span>
+        <h1>Clinical Data: Efficacy, Endometrial Safety &amp; Bone Health</h1>
+      </div>
+
+      <p>Filter clinical trials and cohort studies by therapeutic endpoint:</p>
+      <div class="btn-group" style="margin-bottom: 22px;">
+        <button class="btn btn-primary filter-btn" data-filter="all" onclick="filterStudies('all', this)">All Studies (10)</button>
+        <button class="btn btn-outline filter-btn" data-filter="symptoms" onclick="filterStudies('symptoms', this)">Symptom Relief &amp; QoL</button>
+        <button class="btn btn-outline filter-btn" data-filter="endometrial" onclick="filterStudies('endometrial', this)">Endometrial &amp; Bleeding</button>
+        <button class="btn btn-outline filter-btn" data-filter="bone" onclick="filterStudies('bone', this)">Bone Mineral Density</button>
+        <button class="btn btn-outline filter-btn" data-filter="vascular" onclick="filterStudies('vascular', this)">Vascular &amp; Lipids</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-accent study-card" data-category="symptoms">
+          <span class="hero-badge">Vasomotor Symptoms &bull; RCT</span>
+          <h3>Cieraad D et al. (Arch Gynecol Obstet. 2006)</h3>
+          <p><strong>Design:</strong> 24-week double-blind RCT in 193 peri/postmenopausal women comparing sequential E2 1 mg/DYD 10 mg vs. CEE 0.625 mg/norgestrel 0.15 mg.</p>
+          <div class="bar-row">
+            <div class="bar-label"><span>Hot Flush Reduction from Baseline</span><span>-86%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 86%;"></div></div>
+          </div>
+          <p><strong>Key Finding:</strong> 86% reduction in daily hot flushes, improvement across all Greene Climacteric Scale domains, and lower cyclic bleeding incidence/severity than CEE/norgestrel.</p>
+        </div>
+
+        <div class="card card-accent study-card" data-category="symptoms">
+          <span class="hero-badge">Quality of Life &bull; RCT</span>
+          <h3>Stevenson J et al. (Maturitas. 2010)</h3>
+          <p><strong>Design:</strong> Double-blind placebo-controlled trial in 313 postmenopausal women evaluating continuous combined E2 0.5/2.5 mg and E2 1/5 mg over 13–52 weeks.</p>
+          <p><strong>Key Finding:</strong> Significant reduction in moderate-to-severe hot flushes/day at Week 13 (-6.3 with E2 1/5 mg vs. -4.9 placebo; <em>p</em> &lt; 0.001) and significant improvement in total Menopause Rating Scale (MRS) score.</p>
+        </div>
+
+        <div class="card card-accent study-card" data-category="symptoms">
+          <span class="hero-badge">Perimenopausal KMI &bull; 2026 Cohort</span>
+          <h3>Liu S, Zeng Y, Huang Z. (Front Endocrinol. 2026)</h3>
+          <p><strong>Design:</strong> 12-week cohort comparing E2 1 mg/DYD 10 mg combination vs. DYD monotherapy in perimenopausal women.</p>
+          <div class="bar-row">
+            <div class="bar-label"><span>E2/DYD Clinical Response (&ge;50% KMI Reduction)</span><span>51.2%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 51.2%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>DYD Monotherapy Response</span><span>31.5%</span></div>
+            <div class="bar-track"><div class="bar-fill-muted" style="width: 31.5%;"></div></div>
+          </div>
+          <p><strong>Key Finding:</strong> Mean KMI decreased by 12.5 points with E2/DYD vs. 8.0 with monotherapy (<em>p</em> &lt; 0.001), maintaining physiologic endometrial thickness.</p>
+        </div>
+
+        <div class="card card-accent study-card" data-category="symptoms">
+          <span class="hero-badge">Comparative Sequential &bull; 2026 Study</span>
+          <h3>Yu Y, Lv M, Fu Y. (BMC Women's Health. 2026)</h3>
+          <p><strong>Design:</strong> 6-cycle comparison of sequential E2/DYD (1/10 or 2/10 mg) vs. Estradiol valerate/cyproterone acetate (n = 80).</p>
+          <p><strong>Key Finding:</strong> Comparable KMI reduction (-61.0% vs. -57.4%) with 88.1% hot flash relief and 80.95% insomnia improvement. E2/DYD significantly increased HDL-C (1.42 &rarr; 1.57 mmol/L, <em>p</em> = 0.001) without raising triglycerides.</p>
+        </div>
+
+        <div class="card card-accent study-card" data-category="endometrial">
+          <span class="hero-badge">2-Year Endometrial Safety &bull; RCT</span>
+          <h3>Ferenczy A et al. (Climacteric. 2002)</h3>
+          <p><strong>Design:</strong> 2-year multicenter double-blind RCT in 579 postmenopausal women receiving sequential E2 (1 or 2 mg) + DYD (5–20 mg).</p>
+          <div class="bar-row">
+            <div class="bar-label"><span>Adequate Progestational Response (E2 2/10 mg)</span><span>98.8%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 98.8%;"></div></div>
+          </div>
+          <p><strong>Key Finding:</strong> Zero cases of endometrial hyperplasia over 2 years; predictable, regular mild withdrawal bleeds (~5 days).</p>
+        </div>
+
+        <div class="card card-accent study-card" data-category="endometrial">
+          <span class="hero-badge">Continuous Combined Bleeding &bull; 1-Year Study</span>
+          <h3>Quereux C et al. (Maturitas. 2006)</h3>
+          <p><strong>Design:</strong> 1-year multicenter study of continuous combined E2 1 mg/DYD 5 mg (Doon-E Conti dose) in 290 non-hysterectomized women.</p>
+          <div class="bar-row">
+            <div class="bar-label"><span>Women Without Bleeding by Cycle 12</span><span>80%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+          </div>
+          <p><strong>Key Finding:</strong> 99.6% endometrial protection (0.4% failure rate); bleed-free rate rose from 71% in Cycle 1 to ~80% by Cycle 12.</p>
+        </div>
+
+        <div class="card card-accent study-card" data-category="endometrial">
+          <span class="hero-badge">Dose-Ranging Histology &bull; RCT</span>
+          <h3>Burch DJ et al. (Br J Obstet Gynaecol. 1995)</h3>
+          <p><strong>Design:</strong> 6-cycle RCT in 371 postmenopausal women receiving E2 2 mg + cyclical DYD 5–20 mg.</p>
+          <p><strong>Key Finding:</strong> Zero hyperplasia or malignancy with E2 2 mg/DYD 10 mg; &gt;97% secretory endometrial transformation.</p>
+        </div>
+
+        <div class="card card-accent study-card" data-category="bone">
+          <span class="hero-badge">Bone Mineral Density &bull; 1-Year RCT</span>
+          <h3>Stevenson JC et al. (Maturitas. 2001)</h3>
+          <p><strong>Design:</strong> 1-year double-blind RCT in 214 postmenopausal women on continuous combined E2 1 mg + DYD (5, 10, or 20 mg).</p>
+          <div class="bar-row">
+            <div class="bar-label"><span>Lumbar Spine (L2–L4) BMD Gain at 12 Months</span><span>+3.63%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 72%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Femoral Neck BMD Gain at 12 Months</span><span>+1.16%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 35%;"></div></div>
+          </div>
+        </div>
+
+        <div class="card card-accent study-card" data-category="bone">
+          <span class="hero-badge">2-Year Osteoporosis Prevention &bull; RCT</span>
+          <h3>Osteoporos Int. 2001; 12:251–258</h3>
+          <p><strong>Design:</strong> 2-year double-blind RCT in 595 postmenopausal women comparing sequential E2 1 mg or 2 mg + DYD vs. placebo.</p>
+          <p><strong>Key Finding:</strong> Lumbar spine BMD rose +5.16% (1 mg E2) and +6.71% (2 mg E2) vs. -1.59% loss on placebo (<em>p</em> &lt; 0.001); femoral neck BMD rose +2.67% and +2.52% vs. -1.81% on placebo.</p>
+        </div>
+
+        <div class="card card-accent study-card" data-category="vascular">
+          <span class="hero-badge">Endothelial Function &bull; Crossover RCT</span>
+          <h3>Gambacciani M et al. (Maturitas. 2002)</h3>
+          <p><strong>Design:</strong> Double-blind crossover trial in postmenopausal women with high CAD risk receiving E2 2 mg + DYD 10 mg.</p>
+          <p><strong>Key Finding:</strong> Flow-mediated dilation (FMD) increased from 7.0% to 13.0% (<em>p</em> &lt; 0.05) and vasoconstrictor endothelin-1 decreased, confirming dydrogesterone preserves estrogen's vasodilatory action.</p>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('sec6')">&larr; 6. MHT Guidance</button>
+        <button class="btn btn-primary" onclick="showPage('sec8')">8. Clinical Safety &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 8: CLINICAL SAFETY -->
+    <section id="sec8" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 08</span>
+        <h1>Clinical Safety: Breast, Cardiovascular &amp; Lipid Profiles</h1>
+      </div>
+
+      <h2>1. Breast Cancer Risk Profile</h2>
+      <div class="grid-2">
+        <div class="card card-accent">
+          <h3>Finnish Nationwide Cohort (Lyytinen H et al., Obstet Gynecol 2009)</h3>
+          <p><strong>Population:</strong> 221,551 postmenopausal women followed via the Finnish Cancer Registry.</p>
+          <p><strong>Result:</strong> Women exposed to estradiol/dydrogesterone for &gt;5 years showed <strong>no statistically significant increase</strong> in breast cancer risk (SIR <strong>1.13</strong>; 95% CI: 0.49–2.22), compared with higher risks for MPA (SIR 1.64) and NETA (SIR 2.03).</p>
+        </div>
+
+        <div class="card card-accent">
+          <h3>French E3N Cohort (Fournier A et al., Breast Cancer Res Treat 2008)</h3>
+          <p><strong>Population:</strong> 80,377 postmenopausal women followed for an average of 8.1 years.</p>
+          <p><strong>Result:</strong> Relative risk of invasive breast cancer was lowest with estradiol/dydrogesterone (RR <strong>1.16</strong>; 95% CI: 0.94–1.43) vs. estradiol combined with other synthetic progestogens (RR <strong>1.69</strong>; 95% CI: 1.50–1.91).</p>
+        </div>
+      </div>
+
+      <h2>2. Cardiovascular &amp; Venous Thromboembolism (VTE) Safety</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Study &amp; Database</th>
+              <th>Design &amp; Sample</th>
+              <th>Key Cardiovascular / VTE Findings for Estradiol/Dydrogesterone</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>UK GPRD Study</strong><br>Schneider C et al., <em>Climacteric</em> 2009</td>
+              <td>Nested case-control cohort (&lt;70 yrs)</td>
+              <td>Low incidence rates per 1,000 person-years: Myocardial infarction <strong>0.40</strong> (vs. 0.58 no MHT, 0.68 other MHT), thrombotic stroke <strong>0.27</strong> (vs. 0.93 no MHT), and VTE <strong>0.31</strong> (vs. 0.66 no MHT).</td>
+            </tr>
+            <tr>
+              <td><strong>ESTHER Study</strong><br>Canonico M et al., <em>Circulation</em> 2007</td>
+              <td>271 idiopathic VTE cases vs. 610 matched controls</td>
+              <td>Pregnane derivatives including dydrogesterone showed <strong>no significant association with VTE</strong> (OR 0.9; 95% CI: 0.4–2.3), whereas norpregnane derivatives carried a ~4-fold increased VTE risk (OR 3.9).</td>
+            </tr>
+            <tr>
+              <td><strong>QResearch &amp; CPRD</strong><br>Vinogradova Y et al., <em>BMJ</em> 2019</td>
+              <td>80,396 VTE cases vs. 391,494 controls</td>
+              <td>Among oral combined MHT options, <strong>estradiol + dydrogesterone had the lowest VTE odds ratio</strong> (OR <strong>1.18</strong>; 95% CI: 0.98–1.42) compared with E2/MPA (1.42), E2/NETA (1.68), and CEE/MPA (2.10).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Long-Term Serum Lipid Effects</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Stevenson JC et al. (Climacteric. 2005)</h3>
+          <p>In a 26-cycle placebo-controlled RCT (n = 579), sequential E2 (1 or 2 mg) + dydrogesterone significantly increased protective <strong>HDL cholesterol</strong> (+15% to +23%) and apolipoprotein A1 while significantly reducing atherogenic <strong>LDL cholesterol</strong> and <strong>lipoprotein(a)</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>Hänggi W et al. (Br J Obstet Gynaecol. 1997)</h3>
+          <p>At 24 months, sequential oral E2 2 mg + dydrogesterone 10 mg increased mean HDL cholesterol by <strong>+7%</strong> and reduced LDL cholesterol by <strong>-11.8%</strong>, whereas tibolone reduced HDL cholesterol by -26.8%.</p>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('sec7')">&larr; 7. Clinical Data</button>
+        <button class="btn btn-primary" onclick="showPage('sec9')">9. Guideline Comparison &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 9: GUIDELINE COMPARISON -->
+    <section id="sec9" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 09</span>
+        <h1>Global &amp; Indian Menopause Guideline Comparison</h1>
+      </div>
+
+      <p>Summary of clinical recommendations across major international and national menopause societies:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Society / Guideline</th>
+              <th>Initiation Window</th>
+              <th>Regimen &amp; Route Guidance</th>
+              <th>CVD &amp; VTE Stance</th>
+              <th>Breast Cancer Stance</th>
+              <th>Bone &amp; Osteoporosis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Indian Menopause Society (IMS) 2026</strong></td>
+              <td>Most favorable &le;10 yrs postmenopause; less favorable &gt;10 yrs or age &gt;60; avoid de novo initiation &gt;20 yrs (&ge;70 yrs).</td>
+              <td>scMHT (12–14 days progestogen/mo) in late transition; ccMHT daily in postmenopause. Transdermal preferred in metabolic/VTE risk.</td>
+              <td>Not for CVD prevention. WHI ages 50–59 rare excess VTE (+4 ET, +11 EPT/10k/yr).</td>
+              <td>&lt;1 extra case/1,000/yr. <strong>MP/DYD show no apparent increase &lt;5 yrs</strong>; lower signal than MPA (Grade B).</td>
+              <td>First-line in &lt;60 yrs / &lt;10 yrs postmenopause at intermediate-high fracture risk.</td>
+            </tr>
+            <tr>
+              <td><strong>International Menopause Society (IMS) 2025</strong></td>
+              <td>Recommended &lt;60 yrs or within 10 yrs of menopause after benefit-risk evaluation.</td>
+              <td>Alleviates symptoms in &gt;80% of women. Switch sequential MHT &gt;45 yrs to continuous combined after 5 yrs or by age 54.</td>
+              <td>Transdermal E2 + MP/dydrogesterone/LNG-IUS suitable for VTE-risk women.</td>
+              <td><strong>Risk appears lower with MP or dydrogesterone</strong> vs. other synthetic progestogens.</td>
+              <td>First-line therapy for prevention of menopause-related bone loss and fractures.</td>
+            </tr>
+            <tr>
+              <td><strong>NAMS (The Menopause Society) 2022–2024</strong></td>
+              <td>Initiation &lt;60 yrs or &lt;10 yrs since menopause yields optimal benefit-risk ratio ("timing hypothesis").</td>
+              <td>Most effective for VMS/GSM. Progestogen mandatory if uterus intact. Periodic reassessment.</td>
+              <td>Not approved for primary/secondary CVD prevention; higher risk if initiated &ge;60 yrs.</td>
+              <td>Rare increased risk with EPT (&lt;1 extra case/1,000 women/yr).</td>
+              <td>FDA-approved for prevention (not treatment) of postmenopausal osteoporosis.</td>
+            </tr>
+            <tr>
+              <td><strong>EMAS 2024–2025</strong></td>
+              <td>Individualize by age, time since menopause, and baseline risk profile.</td>
+              <td>Prefer transdermal E2 in elevated VTE risk. Continuous combined MHT even post-hysterectomy in endometriosis.</td>
+              <td>Prefer non-oral route when VTE risk is elevated.</td>
+              <td>Individualized risk counseling and regular clinical/imaging follow-up.</td>
+              <td>Regular clinical and BMD follow-up recommended.</td>
+            </tr>
+            <tr>
+              <td><strong>BMS (British Menopause Society) 2024–2025</strong></td>
+              <td>Avoid late initiation (&gt;60 yrs) unless clinically justified.</td>
+              <td>First-line option for menopausal symptoms aligned with NICE NG23; individualized dose titration.</td>
+              <td>Discuss absolute VTE and cardiovascular risks during counseling.</td>
+              <td>Discuss absolute risk framework aligned with NICE NG23.</td>
+              <td>First-line option for osteoporosis prevention aligned with NICE NG23.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('sec8')">&larr; 8. Clinical Safety</button>
+        <button class="btn btn-primary" onclick="showPage('sec10')">10. References &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 10: REFERENCES -->
+    <section id="sec10" class="page-section">
+      <div class="page-header">
+        <span class="section-num">Section 10</span>
+        <h1>Clinical &amp; Scientific References</h1>
+      </div>
+
+      <div class="card">
+        <ol style="margin-left: 22px; line-height: 1.85;">
+          <li>Milsom I. Menopause-related symptoms and their treatment. Elsevier Sample Chapters.</li>
+          <li>Pallikadavath S et al. Natural menopause among women below 50 years in India: A population-based study. <em>Indian J Med Res</em>. 2016;144(3):366-377.</li>
+          <li>Ahuja M. Age of menopause and determinants of menopause age: A PAN India survey by IMS. <em>J Midlife Health</em>. 2016;7(3):126-131.</li>
+          <li>Santoro N, Epperson CN, Mathews SB. Menopausal Symptoms and Their Management. <em>Endocrinol Metab Clin North Am</em>. 2015;44(3):497-515.</li>
+          <li>Central Drugs Standard Control Organization (CDSCO). Approved Drug Information.</li>
+          <li>Estradiol 1 mg / Dydrogesterone 5 mg film-coated tablets. Summary of Product Characteristics (SmPC), MHRA.</li>
+          <li>Estradiol 2 mg / Dydrogesterone 10 mg film-coated tablets. Summary of Product Characteristics (SmPC), MHRA.</li>
+          <li>Kuhl H. Pharmacology of Estrogens and Gestagens. <em>Menopause Andropause</em>.</li>
+          <li>Düsterberg B, Schmidt-Gollwitzer M, Hümpel M. Pharmacokinetics and biotransformation of estradiol valerate in ovariectomized women. <em>Horm Res</em>. 1985;21(3):145-154.</li>
+          <li>Prescribing Information of Estradiol Hemihydrate.</li>
+          <li>Mattison DR et al. Pharmaco- and toxicokinetics of selected exogenous and endogenous estrogens. <em>Crit Rev Toxicol</em>. 2014;44(8):696-724.</li>
+          <li>Mashchak CA, Lobo RA et al. Comparison of pharmacodynamic properties of various estrogen formulations. <em>Am J Obstet Gynecol</em>. 1982;144(5):511-518.</li>
+          <li>Nichols KC et al. 17 beta-estradiol for postmenopausal estrogen replacement therapy. <em>Obstet Gynecol Surv</em>. 1984;39(4):230-245.</li>
+          <li>Meeta M, Anuradha M, Ashraf AB, Aggarwal K, Digumarti L, Singh T. Clinical practice guidelines for menopause: An executive summary and recommendations: Indian Menopause Society 2026. <em>J Mid-life Health</em>. 2026;17(Suppl 1):S12-S116.</li>
+          <li>Rozenbaum H. Relationships between chemical structure and biological properties of progestogens. <em>Am J Obstet Gynecol</em>. 1982;142:719-724.</li>
+          <li>Boris A, Stevenson RH, Timal T. Some studies on the endocrine properties of dydrogesterone. <em>Steroids</em>. 1966;7:1-10.</li>
+          <li>Tang W, Zhu X, Bian L, Zhang B. Research progress of dydrogesterone in the treatment of endometriosis. <em>Eur J Obstet Gynecol Reprod Biol</em>. 2024;296:120-125.</li>
+          <li>Schindler AE et al. Reprint of classification and pharmacology of progestins. <em>Maturitas</em>. 2008;61(1-2):171-180.</li>
+          <li>Arnautu AM et al. Menopausal Hormone Therapy—Risks, Benefits and Emerging Options: A Narrative Review. <em>Int J Mol Sci</em>. 2025;26(22):11098.</li>
+          <li>Panay N et al.; IMS Recommendations Writing Group. International Menopause Society (IMS) recommendations and key messages on women's midlife health and menopause. <em>Climacteric</em>. 2025;28(6):634-656.</li>
+          <li>The 2022 Hormone Therapy Position Statement of The North American Menopause Society Advisory Panel. <em>Menopause</em>. 2022;29(7):767-794.</li>
+          <li>Erel CT et al. Endometriosis and menopausal health: An EMAS clinical guide. <em>Maturitas</em>. 2025;202:108715.</li>
+          <li>Supporting Clinical Trials: Cieraad D et al. <em>Arch Gynecol Obstet</em> 2006; Stevenson J et al. <em>Maturitas</em> 2010; Liu S et al. <em>Front Endocrinol</em> 2026; Ferenczy A et al. <em>Climacteric</em> 2002; Burch DJ et al. <em>Br J Obstet Gynaecol</em> 1995; Quereux C et al. <em>Maturitas</em> 2006; Stevenson JC et al. <em>Maturitas</em> 2001 &amp; <em>Climacteric</em> 2005; <em>Osteoporos Int</em> 2001; Lyytinen H et al. <em>Obstet Gynecol</em> 2009; Fournier A et al. <em>Breast Cancer Res Treat</em> 2008; Schneider C et al. <em>Climacteric</em> 2009; Canonico M. <em>Circulation</em> 2007; Vinogradova Y et al. <em>BMJ</em> 2019; Yu Y et al. <em>BMC Women's Health</em> 2026; Gambacciani M et al. <em>Maturitas</em> 2002; Hänggi W et al. <em>Br J Obstet Gynaecol</em> 1997; Sator MO et al. <em>Maturitas</em> 2000.</li>
+        </ol>
+      </div>
+
+      <div class="page-nav">
+        <button class="btn btn-outline" onclick="showPage('sec9')">&larr; 9. Guideline Comparison</button>
+        <button class="btn btn-primary" onclick="showPage('overview')">Back to Overview &uarr;</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">ABC Pharmaceuticals | Medical Affairs</div>
+        <p><strong>Doon Tablet</strong> (Doon-E 2/10 &amp; Doon-E Conti) — A Comprehensive Clinical Reference on Menopause Hormone Therapy (MHT).</p>
+      </div>
+      <div>
+        <p><strong>Disclaimer:</strong> The content is designed solely for knowledge upgradation of Healthcare Professionals and is not meant for off-label promotion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function showPage(sectionId) {
+      // Hide all sections
+      document.querySelectorAll('.page-section').forEach(sec => {
+        sec.classList.remove('active');
+      });
+      // Show target section
+      const target = document.getElementById(sectionId);
+      if (target) {
+        target.classList.add('active');
+      }
+      // Update active nav button
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-target') === sectionId);
+      });
+      // Close mobile menu if open
+      const navList = document.getElementById('main-nav');
+      if (navList) {
+        navList.classList.remove('open');
+      }
+      // Scroll smoothly to top
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileMenu() {
+      const navList = document.getElementById('main-nav');
+      if (navList) {
+        navList.classList.toggle('open');
+      }
+    }
+
+    function filterStudies(category, clickedBtn) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('btn-primary');
+        b.classList.add('btn-outline');
+      });
+      clickedBtn.classList.remove('btn-outline');
+      clickedBtn.classList.add('btn-primary');
+
+      document.querySelectorAll('.study-card').forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
